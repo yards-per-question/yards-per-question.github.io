@@ -3,3 +3,8 @@ main{max-width:720px;margin:0 auto;padding:56px 24px}
 h1{font-size:44px;line-height:1.1;margin:0 0 8px}h1 span{color:#f2d675}
 h2{font-size:22px;margin:36px 0 8px;color:#f2d675}
 a{color:#8fc7ff}p,li{color:#e4e2da}.dim{color:#9aa79f;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #2f3d36;vertical-align:top}
+th{color:#f2d675;font-weight:600}
+pre{background:#121a16;padding:12px;overflow-x:auto;font-size:13px;line-height:1.45;border-radius:6px}
+h3{font-size:17px;margin:24px 0 6px;color:#f3f1ea}code{background:#121a16;padding:1px 4px}
